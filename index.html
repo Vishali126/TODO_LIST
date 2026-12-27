@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.css" integrity="sha512-GmZYQ9SKTnOea030Tbiat0Y+jhnYLIpsGAe6QTnToi8hI2nNbVMETHeK4wm4MuYMQdrc38x+sX77+kVD01eNsQ==" crossorigin="anonymous" referrerpolicy="no-referrer">    <title>to do list - 2</title>
+</head>
+<body>
+    <!-- overall -->
+    <div class="overall">
+        <h1>TODO LIST</h1>
+
+        <!-- box -->
+        <div class="container">
+            <div class="button">
+                <button id="addbtn">+Add</button>
+            </div>
+
+            <!-- JavaScript will render the blue cards here -->
+            <div id="cardlist"></div>
+        </div>
+
+        <!-- form -->
+        <div class="box" id="formbox">
+            <h2 id="formtitle">Add</h2>
+            <form>
+                <div class="idfield" id="idbox">
+                    <h5>ID</h5>
+                    <input type="text" id="idinput" >
+                </div>
+
+                <div class="title">
+                    <h5>Title</h5>
+                    <input type="text" placeholder="Title" id="titleinput">
+                </div>
+
+                <div class="description">
+                    <h5>Description</h5>
+                    <textarea id="descinput" placeholder="Description"></textarea>
+                </div>
+
+                <div class="date">
+                    <h5>Date</h5>
+                    <input type="date" id="dateinput">
+                </div>
+
+                <div class="button2">
+                    <button type="button" id="savebtn">Add</button>
+                    <button type="button" id="cancelbtn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./logic.js"></script>
+</body>
+</html>
